@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.revivedwa"
+    android:versionCode="48"
+    android:versionName="1.0.0">
+    <uses-sdk android:minSdkVersion="9" android:targetSdkVersion="24" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <application android:largeHeap="true" android:label="RevivedWA" android:icon="@drawable/icon" android:name="com.revivedwa.app.App" android:allowBackup="false"
+        android:theme="@android:style/Theme.NoTitleBar">
+        <activity android:name="com.revivedwa.app.ChatsActivity" android:label="RevivedWA"
+            android:configChanges="orientation|keyboardHidden|screenSize" android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.revivedwa.app.ConversationActivity" android:label="RevivedWA chat"
+            android:configChanges="orientation|keyboardHidden|screenSize" android:windowSoftInputMode="adjustResize" />
+        <activity android:name="com.revivedwa.app.ImageViewerActivity" android:label="Picture"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.VideoPlayerActivity" android:label="Video"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.FilePickerActivity" android:label="Choose a file"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.MainActivity" android:label="Link device"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.WelcomeActivity" android:label="RevivedWA"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.SettingsHomeActivity" android:label="Settings"
+            android:configChanges="orientation|keyboardHidden|screenSize" android:launchMode="singleTop" />
+        <activity android:name="com.revivedwa.app.AboutActivity" android:label="About"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name="com.revivedwa.app.ShareActivity" android:label="RevivedWA"
+            android:configChanges="orientation|keyboardHidden|screenSize" android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+        <service android:name="com.revivedwa.app.WaService" />
+        <activity android:name="com.revivedwa.app.SettingsActivity" android:label="RevivedWA settings"
+            android:configChanges="orientation|keyboardHidden|screenSize" android:windowSoftInputMode="adjustResize" />
+        <activity android:name="com.revivedwa.app.LogActivity" android:label="RevivedWA log"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+    </application>
+</manifest>

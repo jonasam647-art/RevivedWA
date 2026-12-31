@@ -1,0 +1,10 @@
+*.apk
+*.jks
+*.keystore
+*PRIVATE*
+SIGNING-INFO.txt
+__pycache__/
+build-release.sh
+build/
+release-password.txt
+signing/
