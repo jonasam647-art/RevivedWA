@@ -40,6 +40,9 @@ Needs JDK 8, aapt, dalvik-exchange, the Android API 23 platform and zipalign. Ru
 
 ## License
 The source code is under the MIT License (see `LICENSE`). The artwork and sounds made for RevivedWA are CC0. Third-party components keep their own licenses (see `THIRD-PARTY-NOTICES.txt`). WhatsApp is a trademark of its owner; RevivedWA is not affiliated with it.
+
+## Screenshots
+
 <img width="600" height="1024" alt="Tablet_Welcome_Dark" src="https://github.com/user-attachments/assets/2ad60490-63bc-4f79-a7e8-7d1de776d4a7" />
 <img width="600" height="1024" alt="Tablet_Settings_Light" src="https://github.com/user-attachments/assets/6c9f2387-bf3c-456a-9898-ca8111b60e08" />
 <img width="600" height="1024" alt="Tablet_Settings_Dark" src="https://github.com/user-attachments/assets/ea9e5767-9d32-4fe1-81a7-aa09c8ac3c0e" />
